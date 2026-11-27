@@ -2,6 +2,8 @@
 
 Code and solver logs accompanying *Ranking Beats 1 − 1/e on General Graphs* by Mahsa Derakhshan and Tao Yu.
 
+**Paper:** [Ranking Beats 1 − 1/e on General Graphs (PDF)](https://github.com/sigact-stoc/stoc2027/releases/download/papers-1/683.pdf).
+
 The repository implements the discretized linear program used to analyze Ranking on general graphs and on graphs with restricted odd girth. The general-graph computation at `n = 21` supports the paper's 0.635 approximation guarantee. The mathematical formulation and its connection to the approximation ratio are given in the manuscript.
 
 ## Repository contents
