@@ -40,10 +40,10 @@ For a small initial run, set `n = 1` and `odd_girth = 3`. To use the general-gra
 
 ## Numerical results and reproduction
 
-| Configuration | Reported primal objective | Solver log |
+| Configuration | Reported dual objective | Solver log |
 |---|---:|---|
-| `n = 5`, `odd_girth = 3` | 0.614303734844 | [n05_og3.log](Table_4_results/n05_og3.log) |
-| `n = 21`, `odd_girth = 3` | 0.635243138385 | [n21_og3.log](Table_4_results/n21_og3.log) |
+| `n = 5`, `odd_girth = 3` | 0.614302684 | [n05_og3.log](Table_4_results/n05_og3.log) |
+| `n = 21`, `odd_girth = 3` | 0.635230048 | [n21_og3.log](Table_4_results/n21_og3.log) |
 
 The final barrier iteration in the `n = 21` log reports a dual objective of approximately 0.635230048. The script's final `Objective` line reports `model.ObjVal`; the primal and dual objectives can be inspected separately in the barrier log.
 
